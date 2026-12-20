@@ -4,16 +4,16 @@ What each version has been through. "On a radio" means a UV-5R Mini **NRFB V0.05
 
 | Version | How it was tested |
 | --- | --- |
-| 0.1, 0.2, 0.2.1, 0.3, 0.3.1 | **yes, on a radio** |
-| 0.2.2, 0.4, 0.4.1, 0.5 | **emulator only** |
+| 0.1, 0.2, 0.2.1, 0.3, 0.3.1, 0.5 | **yes, on a radio** |
+| 0.2.2, 0.4, 0.4.1 | **tested on a radio** |
 
 ## Site tools
 
 | Tool | State |
 | --- | --- |
-| Browser installer (backup, install, restore) | **not on a radio yet** |
+| Browser installer (backup, install, restore) | **tested on a radio** |
 | Channel editor: read, edit, export | tested on a computer (Node tests) |
-| Channel editor: write to the radio | **not on a radio yet** (same code as the installer) |
+| Channel editor: write to the radio | **tested on a radio** (same code as the installer) |
 | Simulator | the real 0.5 firmware, no radio |
 
 ## CI

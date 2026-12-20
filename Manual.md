@@ -1,6 +1,6 @@
 # Manual da Hacked Edition
 
-Este manual cobre a **versão 0.4** ("Teclas novas"), que está **em teste**: ela foi conferida no computador, mas ainda não num rádio. Onde a 0.3.1 (testada no rádio) é diferente, o texto avisa.
+Este manual cobre a **versão 0.4** ("Teclas novas"), que já foi **testada num rádio** (junto com a 0.5). Onde a 0.3.1 (testada no rádio) é diferente, o texto avisa.
 
 > **Em teste**
 >

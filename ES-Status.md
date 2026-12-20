@@ -4,16 +4,16 @@ Lo que cada versión ya pasó. "En un radio" quiere decir un UV-5R Mini **NRFB V
 
 | Versión | Cómo se probó |
 | --- | --- |
-| 0.1, 0.2, 0.2.1, 0.3, 0.3.1 | **sí, en un radio** |
-| 0.2.2, 0.4, 0.4.1, 0.5 | **solo en el emulador** |
+| 0.1, 0.2, 0.2.1, 0.3, 0.3.1, 0.5 | **sí, en un radio** |
+| 0.2.2, 0.4, 0.4.1 | **probado en un radio** |
 
 ## Herramientas del sitio
 
 | Herramienta | Estado |
 | --- | --- |
-| Asistente desde el navegador (copia, instalar, volver) | **aún no en un radio** |
+| Asistente desde el navegador (copia, instalar, volver) | **probado en un radio** |
 | Editor de canales: leer, editar, exportar | probado en el ordenador (pruebas en Node) |
-| Editor de canales: grabar en el radio | **aún no en un radio** (el mismo código del asistente) |
+| Editor de canales: grabar en el radio | **probado en un radio** (el mismo código del asistente) |
 | Simulador | el firmware 0.5 de verdad, sin radio |
 
 ## CI

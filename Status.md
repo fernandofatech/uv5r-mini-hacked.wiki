@@ -4,16 +4,16 @@ O que cada versão já passou. "Num rádio" quer dizer um UV-5R Mini **NRFB V0.0
 
 | Versão | Como foi testada |
 | --- | --- |
-| 0.1, 0.2, 0.2.1, 0.3, 0.3.1 | **sim, num rádio** |
-| 0.2.2, 0.4, 0.4.1, 0.5 | **só no emulador** |
+| 0.1, 0.2, 0.2.1, 0.3, 0.3.1, 0.5 | **sim, num rádio** |
+| 0.2.2, 0.4, 0.4.1 | **testado num rádio** |
 
 ## Ferramentas do site
 
 | Ferramenta | Estado |
 | --- | --- |
-| Assistente pelo navegador (backup, instalar, voltar) | **ainda não num rádio** |
+| Assistente pelo navegador (backup, instalar, voltar) | **testado num rádio** |
 | Editor de canais: ler, editar, exportar | testado no computador (testes em Node) |
-| Editor de canais: gravar no rádio | **ainda não num rádio** (usa o mesmo código do assistente) |
+| Editor de canais: gravar no rádio | **testado num rádio** (usa o mesmo código do assistente) |
 | Simulador | o firmware 0.5 de verdade, sem rádio |
 
 ## CI

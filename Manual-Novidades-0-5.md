@@ -2,7 +2,7 @@
 
 > **Atenção**
 >
-> A 0.5 foi testada no computador e no emulador, **ainda não num rádio**. Se você quer o que já passou num rádio, fique na 0.3.1. Dá para experimentar tudo no [simulador](https://mini.moretes.com/simulador.html).
+> A 0.5 foi testada no computador, no emulador e **num rádio de verdade**. Dá para experimentar tudo no [simulador](https://mini.moretes.com/simulador.html).
 
 Tudo o que a 0.5 acrescenta, com o caminho no menu. A trava de transmissão, os canais e os ajustes do seu rádio não mudam; um rádio que vem da 0.4 começa com o padrão, que se comporta como a 0.4.
 
