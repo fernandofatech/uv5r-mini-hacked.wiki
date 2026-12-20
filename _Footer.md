@@ -1,0 +1,1 @@
+Site oficial: [mini.moretes.com](https://mini.moretes.com/) · Hacked Edition por PU2TQF · Código MIT com Commons Clause, veja [LICENSE.md](https://github.com/fernandofatech/uv5r-mini-hacked/blob/HEAD/LICENSE.md)
