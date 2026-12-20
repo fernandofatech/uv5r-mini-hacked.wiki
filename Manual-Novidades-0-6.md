@@ -1,0 +1,28 @@
+# Novidades da 0.6 **0.6**
+
+> **Atenção**
+>
+> A 0.6 foi testada no computador e no emulador, **ainda não num rádio**. Faça backup antes. Se prefere o caminho testado, fique na 0.5.
+
+## Região de radioamador (MENU 0 9 8)
+
+O rádio continua transmitindo **só em faixas de radioamador**. O que a 0.6 acrescenta é a escolha de **qual tabela** vale, para quem é licenciado em outra região:
+
+| Região | Transmite em |
+| --- | --- |
+| BRASIL (padrão de fábrica) | 144-148 e 430-440 MHz |
+| R1 EUROPA/AFRICA | 144-146 e 430-440 MHz |
+| R2 AMERICAS | 144-148 e 420-450 MHz |
+| R3 ASIA/OCEANIA | 144-148 e 430-440 MHz |
+
+- Para trocar: **MENU 0 9 8**, <kbd>▲</kbd>/<kbd>▼</kbd>, **MENU**. Aparece `OPERE SO DENTRO DA SUA LICENCA`: **MENU** confirma, **EXIT** desiste.
+- A recepção continua livre em todas as regiões.
+- Um rádio que vem da 0.5 continua no Brasil. Canais e ajustes passam pela atualização.
+- Nem os apps nem o link de ajustes do PC trocam a região: só as teclas do rádio, com o aviso.
+- 50-54 e 222-225 MHz não entram: este rádio não transmite nessas faixas.
+
+Cada um opera dentro da própria licença. Detalhes em [Transmitir](https://github.com/fernandofatech/uv5r-mini-hacked/wiki/Manual-Transmitir#região-de-radioamador).
+
+---
+
+Anterior: [Escuta dupla e monitor](https://github.com/fernandofatech/uv5r-mini-hacked/wiki/Manual-Escuta-dupla) · Próxima: [Novidades da 0.5](https://github.com/fernandofatech/uv5r-mini-hacked/wiki/Manual-Novidades-0-5)

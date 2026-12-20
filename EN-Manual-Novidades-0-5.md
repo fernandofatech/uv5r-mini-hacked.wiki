@@ -80,4 +80,4 @@ The battery percentage no longer jumps: it only moves after the reading stays 2 
 
 ---
 
-Previous: [Dual watch and monitor](https://github.com/fernandofatech/uv5r-mini-hacked/wiki/EN-Manual-Escuta-dupla) · Next: [FM radio](https://github.com/fernandofatech/uv5r-mini-hacked/wiki/EN-Manual-Radio-fm)
+Previous: [What is new in 0.6](https://github.com/fernandofatech/uv5r-mini-hacked/wiki/EN-Manual-Novidades-0-6) · Next: [FM radio](https://github.com/fernandofatech/uv5r-mini-hacked/wiki/EN-Manual-Radio-fm)

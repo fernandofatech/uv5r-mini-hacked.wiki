@@ -30,4 +30,4 @@ A side without a signal shows how long ago it was last heard (`42S` in green up 
 
 ---
 
-Previous: [Transmit](https://github.com/fernandofatech/uv5r-mini-hacked/wiki/EN-Manual-Transmitir) · Next: [What is new in 0.5](https://github.com/fernandofatech/uv5r-mini-hacked/wiki/EN-Manual-Novidades-0-5)
+Previous: [Transmit](https://github.com/fernandofatech/uv5r-mini-hacked/wiki/EN-Manual-Transmitir) · Next: [What is new in 0.6](https://github.com/fernandofatech/uv5r-mini-hacked/wiki/EN-Manual-Novidades-0-6)

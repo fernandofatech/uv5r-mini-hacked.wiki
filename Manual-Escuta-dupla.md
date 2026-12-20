@@ -30,4 +30,4 @@ Um lado sem sinal mostra há quanto tempo ele foi ouvido pela última vez (`42S`
 
 ---
 
-Anterior: [Transmitir](https://github.com/fernandofatech/uv5r-mini-hacked/wiki/Manual-Transmitir) · Próxima: [Novidades da 0.5](https://github.com/fernandofatech/uv5r-mini-hacked/wiki/Manual-Novidades-0-5)
+Anterior: [Transmitir](https://github.com/fernandofatech/uv5r-mini-hacked/wiki/Manual-Transmitir) · Próxima: [Novidades da 0.6](https://github.com/fernandofatech/uv5r-mini-hacked/wiki/Manual-Novidades-0-6)

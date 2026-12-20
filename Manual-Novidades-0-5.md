@@ -80,4 +80,4 @@ A porcentagem da bateria não pula mais: ela só muda depois de a leitura ficar 
 
 ---
 
-Anterior: [Escuta dupla e monitor](https://github.com/fernandofatech/uv5r-mini-hacked/wiki/Manual-Escuta-dupla) · Próxima: [Rádio FM](https://github.com/fernandofatech/uv5r-mini-hacked/wiki/Manual-Radio-fm)
+Anterior: [Novidades da 0.6](https://github.com/fernandofatech/uv5r-mini-hacked/wiki/Manual-Novidades-0-6) · Próxima: [Rádio FM](https://github.com/fernandofatech/uv5r-mini-hacked/wiki/Manual-Radio-fm)

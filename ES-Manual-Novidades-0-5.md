@@ -80,4 +80,4 @@ El porcentaje de batería ya no salta: solo cambia después de que la lectura se
 
 ---
 
-Anterior: [Doble escucha y monitor](https://github.com/fernandofatech/uv5r-mini-hacked/wiki/ES-Manual-Escuta-dupla) · Siguiente: [Radio FM](https://github.com/fernandofatech/uv5r-mini-hacked/wiki/ES-Manual-Radio-fm)
+Anterior: [Novedades de la 0.6](https://github.com/fernandofatech/uv5r-mini-hacked/wiki/ES-Manual-Novidades-0-6) · Siguiente: [Radio FM](https://github.com/fernandofatech/uv5r-mini-hacked/wiki/ES-Manual-Radio-fm)

@@ -14,6 +14,7 @@
   - [Varredura](https://github.com/fernandofatech/uv5r-mini-hacked/wiki/Manual-Varredura)
   - [Transmitir](https://github.com/fernandofatech/uv5r-mini-hacked/wiki/Manual-Transmitir)
   - [Escuta dupla e monitor](https://github.com/fernandofatech/uv5r-mini-hacked/wiki/Manual-Escuta-dupla)
+  - [Novidades da 0.6](https://github.com/fernandofatech/uv5r-mini-hacked/wiki/Manual-Novidades-0-6)
   - [Novidades da 0.5](https://github.com/fernandofatech/uv5r-mini-hacked/wiki/Manual-Novidades-0-5)
 - **Recursos**
   - [Rádio FM](https://github.com/fernandofatech/uv5r-mini-hacked/wiki/Manual-Radio-fm)
@@ -46,6 +47,7 @@
   - [Scan](https://github.com/fernandofatech/uv5r-mini-hacked/wiki/EN-Manual-Varredura)
   - [Transmit](https://github.com/fernandofatech/uv5r-mini-hacked/wiki/EN-Manual-Transmitir)
   - [Dual watch and monitor](https://github.com/fernandofatech/uv5r-mini-hacked/wiki/EN-Manual-Escuta-dupla)
+  - [What is new in 0.6](https://github.com/fernandofatech/uv5r-mini-hacked/wiki/EN-Manual-Novidades-0-6)
   - [What is new in 0.5](https://github.com/fernandofatech/uv5r-mini-hacked/wiki/EN-Manual-Novidades-0-5)
 - **Features**
   - [FM radio](https://github.com/fernandofatech/uv5r-mini-hacked/wiki/EN-Manual-Radio-fm)
@@ -78,6 +80,7 @@
   - [Escaneo](https://github.com/fernandofatech/uv5r-mini-hacked/wiki/ES-Manual-Varredura)
   - [Transmitir](https://github.com/fernandofatech/uv5r-mini-hacked/wiki/ES-Manual-Transmitir)
   - [Doble escucha y monitor](https://github.com/fernandofatech/uv5r-mini-hacked/wiki/ES-Manual-Escuta-dupla)
+  - [Novedades de la 0.6](https://github.com/fernandofatech/uv5r-mini-hacked/wiki/ES-Manual-Novidades-0-6)
   - [Novedades de la 0.5](https://github.com/fernandofatech/uv5r-mini-hacked/wiki/ES-Manual-Novidades-0-5)
 - **Funciones**
   - [Radio FM](https://github.com/fernandofatech/uv5r-mini-hacked/wiki/ES-Manual-Radio-fm)
