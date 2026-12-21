@@ -2,7 +2,7 @@
 
 > **Atenção**
 >
-> A 0.6 foi testada no computador e no emulador, **ainda não num rádio**. Faça backup antes. Se prefere o caminho testado, fique na 0.5.
+> A 0.6 foi testada **num rádio de verdade**. Use a [0.6.1](https://mini.moretes.com/versoes.html#v0-6-1), que corrige os dois detalhes achados nesse teste. Faça backup antes de atualizar.
 
 ## Região de radioamador (MENU 0 9 8)
 
